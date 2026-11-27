@@ -1,0 +1,229 @@
+/* 1. COLOR & THEME VARIABLES */
+:root {
+  --primary: #1e3a8a;
+  --accent: #0f766e;
+  --bg: #f1f5f9;
+  --card-bg: #ffffff;
+  --text: #1e293b;
+  --muted: #64748b;
+  --border: #e2e8f0;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.container {
+  width: 92%;
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+/* 2. TOP HEADER */
+.topbar {
+  background-color: var(--primary);
+  color: #ffffff;
+  padding: 15px 0;
+}
+
+.topbar-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.brand {
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+
+.student-badge {
+  background-color: rgba(255, 255, 255, 0.15);
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+}
+
+/* 3. MAIN DASHBOARD LAYOUT */
+.main-layout {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 22px;
+  margin-top: 24px;
+  margin-bottom: 40px;
+}
+
+/* Sidebar */
+.sidebar {
+  background-color: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 20px;
+  height: fit-content;
+}
+
+.sidebar h3 {
+  font-size: 1rem;
+  color: var(--muted);
+  margin-bottom: 12px;
+  text-transform: uppercase;
+}
+
+.sidebar ul {
+  list-style: none;
+}
+
+.sidebar li {
+  margin-bottom: 8px;
+}
+
+.sidebar a {
+  display: block;
+  text-decoration: none;
+  color: var(--text);
+  padding: 9px 12px;
+  border-radius: 6px;
+  font-weight: bold;
+  font-size: 0.95rem;
+}
+
+.sidebar li.active a,
+.sidebar a:hover {
+  background-color: var(--primary);
+  color: #ffffff;
+}
+
+/* Content Cards */
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.welcome-card {
+  background: linear-gradient(135deg, var(--primary), var(--accent));
+  color: #ffffff;
+  padding: 24px;
+  border-radius: 10px;
+}
+
+.welcome-card h1 {
+  font-size: 1.6rem;
+  margin-bottom: 6px;
+}
+
+.card {
+  background-color: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 22px;
+}
+
+.card h2 {
+  color: var(--primary);
+  font-size: 1.25rem;
+  margin-bottom: 14px;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 8px;
+}
+
+.portal-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+/* Results Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  text-align: left;
+  padding: 10px;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.95rem;
+}
+
+th {
+  color: var(--muted);
+}
+
+/* Announcements */
+.announcement-item {
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.announcement-item:last-child {
+  border-bottom: none;
+}
+
+.announcement-item h4 {
+  color: var(--accent);
+  margin-bottom: 4px;
+}
+
+.announcement-item p {
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+/* Enrolled Courses */
+.courses-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+.course-pill {
+  background-color: var(--bg);
+  border: 1px solid var(--border);
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 0.95rem;
+}
+
+/* UX Research Blocks */
+.ux-block {
+  margin-bottom: 16px;
+}
+
+.ux-block h3 {
+  color: var(--accent);
+  font-size: 1.05rem;
+  margin-bottom: 6px;
+}
+
+.ux-block ul,
+.ux-block ol {
+  margin-left: 20px;
+  color: var(--text);
+}
+
+.ux-block li {
+  margin-bottom: 4px;
+}
+
+/* Responsive Design for Mobile */
+@media (max-width: 768px) {
+  .main-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .portal-grid {
+    grid-template-columns: 1fr;
+  }
+}
