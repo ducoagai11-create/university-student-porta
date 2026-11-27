@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>University Student Portal - UX & UI Design</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Top Navigation Bar -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">GSU Student Portal</div>
+      <div class="student-badge">Hodan Warsame | ID: GSU-2026</div>
+    </div>
+  </header>
+
+  <main class="container main-layout">
+
+    <!-- Sidebar Navigation (UI Design) -->
+    <aside class="sidebar">
+      <h3>Portal Menu</h3>
+      <ul>
+        <li class="active"><a href="#dashboard">Dashboard</a></li>
+        <li><a href="#results">Exam Results</a></li>
+        <li><a href="#courses">My Courses</a></li>
+        <li><a href="#announcements">Announcements</a></li>
+        <li><a href="#ux-research">UX Research</a></li>
+      </ul>
+    </aside>
+
+    <!-- Main Content Area -->
+    <div class="content">
+
+      <!-- Welcome Banner -->
+      <section id="dashboard" class="welcome-card">
+        <h1>Welcome back, Hodan!</h1>
+        <p>Semester: Fall 2026 &nbsp;|&nbsp; Status: Active &nbsp;|&nbsp; Current GPA: <strong>3.80</strong></p>
+      </section>
+
+      <!-- 3 Core Features Grid: Results, Courses, Announcements -->
+      <div class="portal-grid">
+
+        <!-- Feature 1: Examination Results -->
+        <section id="results" class="card">
+          <h2>Examination Results</h2>
+          <table>
+            <thead>
+              <tr>
+                <th>Course</th>
+                <th>Score</th>
+                <th>Grade</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Web Development</td>
+                <td>92%</td>
+                <td>A</td>
+              </tr>
+              <tr>
+                <td>Database Systems</td>
+                <td>87%</td>
+                <td>B+</td>
+              </tr>
+              <tr>
+                <td>Computer Networks</td>
+                <td>90%</td>
+                <td>A-</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+
+        <!-- Feature 2: University Announcements -->
+        <section id="announcements" class="card">
+          <h2>University Announcements</h2>
+          <div class="announcement-item">
+            <h4>Midterm Exam Timetable Released</h4>
+            <p>Check your faculty notice board and portal schedule for exam room details.</p>
+          </div>
+          <div class="announcement-item">
+            <h4>Course Registration Deadline</h4>
+            <p>All students must confirm their semester courses before Friday at 4:00 PM.</p>
+          </div>
+        </section>
+
+      </div>
+
+      <!-- Feature 3: My Courses -->
+      <section id="courses" class="card">
+        <h2>My Enrolled Courses</h2>
+        <div class="courses-list">
+          <div class="course-pill">
+            <strong>CS301:</strong> Web Development &amp; UI Design
+          </div>
+          <div class="course-pill">
+            <strong>DB204:</strong> Relational Database Management
+          </div>
+          <div class="course-pill">
+            <strong>NT302:</strong> Computer Networks &amp; Routing
+          </div>
+        </div>
+      </section>
+
+      <!-- UX Research Section (Required Deliverable) -->
+      <section id="ux-research" class="card ux-section">
+        <h2>UX Research Summary</h2>
+
+        <div class="ux-block">
+          <h3>1. Student User Persona</h3>
+          <p><strong>Name:</strong> Hodan Warsame (20 years old, 3rd Year IT Student)</p>
+          <p><strong>Goal:</strong> Quickly check exam results, track registered courses, and stay updated on university announcements using her phone or laptop.</p>
+          <p><strong>Frustrations:</strong> Slow pages, confusing menus, and missing important announcements.</p>
+        </div>
+
+        <div class="ux-block">
+          <h3>2. Three Identified Problems</h3>
+          <ul>
+            <li><strong>Hard-to-find exam results:</strong> Grades are buried under multiple sub-menus.</li>
+            <li><strong>Missed announcements:</strong> Important notices are scattered across social media and notice boards.</li>
+            <li><strong>Cluttered navigation:</strong> Too many unorganized links confuse students on mobile screens.</li>
+          </ul>
+        </div>
+
+        <div class="ux-block">
+          <h3>3. Recommended User Journey (Checking Results)</h3>
+          <ol>
+            <li>Log in with Student ID and password.</li>
+            <li>Land directly on the clean Student Dashboard.</li>
+            <li>View recent grades immediately or click <em>Exam Results</em> for full semester details.</li>
+          </ol>
+        </div>
+
+        <div class="ux-block">
+          <h3>4. How This Design Solves Students' Problems</h3>
+          <p>
+            This design places <strong>Exam Results</strong>, <strong>My Courses</strong>, and <strong>Announcements</strong> on one clear dashboard with simple sidebar navigation, reducing extra clicks and making information readable on both desktop and mobile devices.
+          </p>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+</body>
+</html>
